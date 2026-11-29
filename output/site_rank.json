@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28 04:31:49",
+ "generated_at": "2026-11-29 03:29:41",
  "sites": {
   "🍓糯米┃秒播": {
    "pool": "active",
@@ -99,9 +99,9 @@
   },
   "🧲新6V┃磁力": {
    "pool": "active",
-   "latency_ms": 1301,
+   "latency_ms": 1208,
    "fail_streak": 0,
-   "ok_streak": 58
+   "ok_streak": 59
   },
   "🦉咕咕┃动漫": {
    "pool": "active",
@@ -159,15 +159,15 @@
   },
   "🐯虎牙┃直播": {
    "pool": "active",
-   "latency_ms": 366,
+   "latency_ms": 288,
    "fail_streak": 0,
-   "ok_streak": 58
+   "ok_streak": 59
   },
   "🐟斗鱼┃直播": {
    "pool": "active",
-   "latency_ms": 353,
+   "latency_ms": 309,
    "fail_streak": 0,
-   "ok_streak": 58
+   "ok_streak": 59
   },
   "🅱哔哔演唱会┃弹幕": {
    "pool": "active",
@@ -177,9 +177,9 @@
   },
   "📚儿童┃启蒙": {
    "pool": "active",
-   "latency_ms": 520,
+   "latency_ms": 287,
    "fail_streak": 0,
-   "ok_streak": 58
+   "ok_streak": 59
   },
   "📚少儿┃教育": {
    "pool": "active",
@@ -207,21 +207,21 @@
   },
   "闪电资源(切)": {
    "pool": "active",
-   "latency_ms": 234,
+   "latency_ms": 209,
    "fail_streak": 0,
-   "ok_streak": 11
+   "ok_streak": 12
   },
   "影视 | 建安": {
    "pool": "bench",
    "latency_ms": 1182,
-   "fail_streak": 2,
+   "fail_streak": 3,
    "ok_streak": 0
   },
   "新浪资源(切)": {
    "pool": "active",
-   "latency_ms": 369,
+   "latency_ms": 367,
    "fail_streak": 0,
-   "ok_streak": 7
+   "ok_streak": 8
   },
   "火速 | 采集": {
    "pool": "active",
@@ -231,14 +231,14 @@
   },
   "影视 | 天涯": {
    "pool": "active",
-   "latency_ms": 299,
+   "latency_ms": 158,
    "fail_streak": 0,
-   "ok_streak": 2
+   "ok_streak": 3
   },
   "影视 | 极速[直连]": {
    "pool": "bench",
    "latency_ms": 135,
-   "fail_streak": 2,
+   "fail_streak": 3,
    "ok_streak": 0
   },
   "玉兔 | 采集": {
@@ -250,14 +250,14 @@
   "光速资源(切)": {
    "pool": "bench",
    "latency_ms": 142,
-   "fail_streak": 2,
+   "fail_streak": 3,
    "ok_streak": 0
   },
   "红牛资源(切)": {
    "pool": "active",
    "latency_ms": 140,
    "fail_streak": 0,
-   "ok_streak": 7
+   "ok_streak": 8
   },
   "乐播 | 采集": {
    "pool": "active",
@@ -267,9 +267,9 @@
   },
   "360 | 采集": {
    "pool": "active",
-   "latency_ms": 1555,
+   "latency_ms": 1320,
    "fail_streak": 0,
-   "ok_streak": 52
+   "ok_streak": 53
   },
   "滴滴 | 采集": {
    "pool": "active",
@@ -279,14 +279,14 @@
   },
   "索尼 | 采集 ": {
    "pool": "active",
-   "latency_ms": 58,
+   "latency_ms": 113,
    "fail_streak": 0,
-   "ok_streak": 25
+   "ok_streak": 26
   },
   "非凡 | 采集": {
    "pool": "bench",
    "latency_ms": 937,
-   "fail_streak": 2,
+   "fail_streak": 3,
    "ok_streak": 0
   },
   "大地 | 采集": {
@@ -297,15 +297,15 @@
   },
   "暴風 | 采集": {
    "pool": "active",
-   "latency_ms": 801,
+   "latency_ms": 500,
    "fail_streak": 0,
-   "ok_streak": 4
+   "ok_streak": 5
   },
   "无尽 | 采集": {
    "pool": "active",
-   "latency_ms": 546,
+   "latency_ms": 203,
    "fail_streak": 0,
-   "ok_streak": 1
+   "ok_streak": 2
   },
   "辣椒 | 采集": {
    "pool": "active",
@@ -316,92 +316,92 @@
   "天堂 | 采集": {
    "pool": "active",
    "latency_ms": 1039,
-   "fail_streak": 0,
-   "ok_streak": 1
+   "fail_streak": 1,
+   "ok_streak": 0
   },
   "百度": {
    "pool": "active",
-   "latency_ms": 338,
+   "latency_ms": 185,
    "fail_streak": 0,
-   "ok_streak": 25
+   "ok_streak": 26
   },
   "量子 | 采集": {
    "pool": "active",
    "latency_ms": 1666,
-   "fail_streak": 0,
-   "ok_streak": 1
+   "fail_streak": 1,
+   "ok_streak": 0
   },
   "艾旦 | 采集": {
-   "pool": "bench",
-   "latency_ms": 1915,
+   "pool": "active",
+   "latency_ms": 1095,
    "fail_streak": 0,
-   "ok_streak": 1
+   "ok_streak": 2
   },
   "金鹰 | 采集": {
    "pool": "bench",
    "latency_ms": 230,
-   "fail_streak": 2,
+   "fail_streak": 3,
    "ok_streak": 0
   },
   "茅台 | 采集": {
    "pool": "attic",
    "latency_ms": 1614,
-   "fail_streak": 21,
+   "fail_streak": 22,
    "ok_streak": 0
   },
   "豆瓣 | 采集": {
    "pool": "attic",
    "latency_ms": 1263,
-   "fail_streak": 30,
+   "fail_streak": 31,
    "ok_streak": 0
   },
   "牛牛 | 采集": {
    "pool": "active",
-   "latency_ms": 255,
+   "latency_ms": 198,
    "fail_streak": 0,
-   "ok_streak": 31
+   "ok_streak": 32
   },
   "最大 | 采集": {
    "pool": "active",
-   "latency_ms": 253,
+   "latency_ms": 178,
    "fail_streak": 0,
-   "ok_streak": 11
+   "ok_streak": 12
   },
   "魔都 | 采集": {
    "pool": "active",
-   "latency_ms": 280,
+   "latency_ms": 179,
    "fail_streak": 0,
-   "ok_streak": 16
+   "ok_streak": 17
   },
   "飘零 | 采集": {
    "pool": "attic",
    "latency_ms": null,
-   "fail_streak": 57,
+   "fail_streak": 58,
    "ok_streak": 0
   },
   "豪华 | 采集": {
    "pool": "active",
-   "latency_ms": 882,
+   "latency_ms": 346,
    "fail_streak": 0,
-   "ok_streak": 23
+   "ok_streak": 24
   },
   "爱奇艺 | 采集": {
    "pool": "active",
-   "latency_ms": 2731,
+   "latency_ms": 950,
    "fail_streak": 0,
-   "ok_streak": 4
+   "ok_streak": 5
   },
   "虎牙 | 采集": {
    "pool": "active",
-   "latency_ms": 717,
-   "fail_streak": 1,
-   "ok_streak": 0
+   "latency_ms": 471,
+   "fail_streak": 0,
+   "ok_streak": 1
   },
   "鸭鸭 | 采集": {
    "pool": "active",
    "latency_ms": 217,
    "fail_streak": 0,
-   "ok_streak": 11
+   "ok_streak": 12
   }
  }
 }
