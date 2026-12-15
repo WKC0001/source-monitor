@@ -8,7 +8,7 @@
   {
    "name": "vbskycn-iptv4",
    "ok": true,
-   "entries": 270
+   "entries": 333
   },
   {
    "name": "suxuang-iptv",
@@ -39,18 +39,18 @@
   {
    "name": "epg-pw",
    "ok": true,
-   "entries": 1878
+   "entries": 1609
   }
  ],
- "channels": 674,
- "urls_alive": 862,
+ "channels": 691,
+ "urls_alive": 886,
  "groups": {
-  "央视": 71,
-  "卫视": 42,
-  "电影": 67,
+  "央视": 70,
+  "卫视": 41,
+  "电影": 69,
   "体育": 5,
-  "港澳台国际": 63,
-  "地方": 27,
-  "其他": 399
+  "港澳台国际": 64,
+  "地方": 45,
+  "其他": 397
  }
 }
