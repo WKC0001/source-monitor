@@ -2,14 +2,13 @@
  "upstreams": [
   {
    "name": "Guovin-iptv",
-   "ok": false,
-   "entries": 0,
-   "err": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "entries": 1616
   },
   {
    "name": "vbskycn-iptv4",
    "ok": true,
-   "entries": 314
+   "entries": 327
   },
   {
    "name": "suxuang-iptv",
@@ -40,17 +39,18 @@
   {
    "name": "epg-pw",
    "ok": true,
-   "entries": 1708
+   "entries": 1774
   }
  ],
- "channels": 578,
- "urls_alive": 618,
+ "channels": 688,
+ "urls_alive": 880,
  "groups": {
-  "央视": 49,
-  "卫视": 28,
+  "央视": 70,
+  "其他": 401,
+  "卫视": 41,
   "电影": 67,
-  "港澳台国际": 64,
-  "地方": 135,
-  "其他": 235
+  "体育": 4,
+  "港澳台国际": 62,
+  "地方": 43
  }
 }
