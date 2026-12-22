@@ -4,34 +4,27 @@
   "type": 1,
   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
   "ext": null,
-  "fail_streak": 6
- },
- {
-  "name": "最大 | 采集",
-  "type": 1,
-  "api": "https://zuidazy.me/api.php/provide/vod/",
-  "ext": null,
-  "fail_streak": 0
+  "fail_streak": 7
  },
  {
   "name": "茅台 | 采集",
   "type": 1,
   "api": "https://mtzy.me/api.php/provide/vod/",
   "ext": null,
-  "fail_streak": 44
+  "fail_streak": 45
  },
  {
   "name": "豆瓣 | 采集",
   "type": 1,
   "api": "https://dbzy.tv/api.php/provide/vod/",
   "ext": null,
-  "fail_streak": 53
+  "fail_streak": 54
  },
  {
   "name": "飘零 | 采集",
   "type": 1,
   "api": "https://p2100.net/api.php/provide/vod/",
   "ext": null,
-  "fail_streak": 80
+  "fail_streak": 81
  }
 ]
